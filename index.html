@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vlada Frizer - Profesionalni Barbershop u Beogradu | Šišanje, Brijanje, Fade</title>
+    <meta name="description" content="Vlada Frizer - Premium barbershop u Beogradu. Profesionalno šišanje, brijanje i fade. Rezervišite termin danas i doživite luksuznu uslugu na najviše.">
+    <meta name="keywords" content="barbershop, šišanje, brijanje, styling, muška frizerska, Beograd, profesionalno">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vlada Frizer - Profesionalni Barbershop u Beogradu">
+    <meta property="og:description" content="Premium barbershop sa profesionalnim uslugama šišanja, brijanja i fade. Rezervišite termin danas!">
+    <meta property="og:image" content="https://images.pexels.com/photos/3998365/pexels-photo-3998365.jpeg">
+    <meta property="og:url" content="https://vladafrizer.com">
+    <meta property="og:type" content="business.business">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✂️</text></svg>">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HairSalon",
+        "name": "Vlada Frizer",
+        "description": "Profesionalni barbershop u Beogradu sa premium uslugama šišanja, brijanja i fade",
+        "url": "https://vladafrizer.com",
+        "telephone": "+381 11 123 4567",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Knez Mihailova 15",
+            "addressLocality": "Beograd",
+            "postalCode": "11000",
+            "addressCountry": "RS"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.8176,
+            "longitude": 20.4633
+        },
+        "openingHours": [
+            "Mo-Fr 09:00-20:00",
+            "Sa 09:00-18:00",
+            "Su 10:00-16:00"
+        ],
+        "priceRange": "$$",
+        "image": "https://images.pexels.com/photos/3998365/pexels-photo-3998365.jpeg",
+        "sameAs": [
+            "https://www.instagram.com/vladafrizer",
+            "https://www.facebook.com/vladafrizer"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Vlada Frizer</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Početna</a></li>
+                <li><a href="#services" class="nav-link">Usluge</a></li>
+                <li><a href="#pricing" class="nav-link">Cene</a></li>
+                <li><a href="#gallery" class="nav-link">Galerija</a></li>
+                <li><a href="#team" class="nav-link">Tim</a></li>
+                <li><a href="#testimonials" class="nav-link">Recenzije</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg" alt="Luxury Barber Shop Interior" loading="lazy">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Dobrodošli kod<br><span class="gold-text">Vlade </span></h1>
+                <p class="hero-subtitle">Profesionalne usluge šišanja, brijanja i fade u luksuznoj atmosferi.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Rezerviši sada</a>
+                    <a href="tel:+381111234567" class="btn btn-secondary">Pozovi</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Naše Usluge</h2>
+                <p class="section-subtitle">Premium usluge za savremene muškarce</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">✂️</div>
+                    <h3>Šišanje</h3>
+                    <p>Savremeno i precizno šišanje koje ističe tvoj stil.</p>
+                    <div class="service-details">
+                        <span class="duration">25 min</span>
+                        <span class="price">800 RSD</span>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">🪒</div>
+                    <h3>Brijanje</h3>
+                    <p>Profesionalno brijanje za glatko i osveženo lice.</p>
+                    <div class="service-details">
+                        <span class="duration">30 min</span>
+                        <span class="price">1.000 RSD</span>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">✨</div>
+                    <h3>Fade</h3>
+                    <p>Precizan fade sa savršenim prelazima za moderan izgled.</p>
+                    <div class="service-details">
+                        <span class="duration">30 min</span>
+                        <span class="price">1.200 RSD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galerija</h2>
+                <p class="section-subtitle">Pogledajte naš rad</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="https://www.barberstake.com/wp-content/uploads/2025/01/Mid-Burst-Fade.jpg" alt="" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://cdn.shopify.com/s/files/1/0029/0868/4397/files/Mid-Fade-Haircut_600x600.webp?v=1751273586" alt=" " loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://cdn.shopify.com/s/files/1/0029/0868/4397/files/Low_Taper_Fade_Fluffy_Hair.png?v=1747859628" alt=" " loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://www.barberstake.com/wp-content/uploads/2025/01/Short-Hair-with-Mid-Fade.jpg" alt="" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.squarespace-cdn.com/content/v1/6270536f27fa2a2db87d05c3/1733263672734-ENIBW600H8G2LXMNFTC7/Drop+or+Dart+Fade.jpg" alt="" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://www.barberstake.com/wp-content/uploads/2025/03/Low-Fade-Haircuts-995x503.jpg" alt="" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Naš Tim</h2>
+                <p class="section-subtitle">Upoznajte naše profesionalne berbere</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="team-photo">
+                        <img src="" alt="" loading="lazy">
+                    </div>
+                    <h3>Vlada</h3>
+                    <p class="role">Frizer</p>
+                    <p class="bio">Profesionalni muški frizer, preko 10 godina radnog iskustva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Zadovoljne Mušterije</h2>
+                <p class="section-subtitle">Vaše zadovoljstvo je naš uspeh</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Najbolji barbershop u Beogradu! Profesionalna usluga, odlična atmosfera i uvek sam zadovoljan rezultatom."</p>
+                    <div class="author">
+                        <strong>Milan Stojanović</strong>
+                        <span>Redovan klijent</span>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Vlada je pravi umetnik! Moja frizura nikad nije bila bolja. Toplo preporučujem svima."</p>
+                    <div class="author">
+                        <strong>Aleksandar Nikolić</strong>
+                        <span>Klijent od 3 godine</span>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Luksuzno iskustvo od početka do kraja. Svaki detalj je savršen, od ambijenta do krajnjeg rezultata."</p>
+                    <div class="author">
+                        <strong>Petar Jovanović</strong>
+                        <span>Novi klijent</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Često postavljana pitanja</h2>
+                <p class="section-subtitle">Odgovori na najčešća pitanja naših klijenata</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="0">
+                    <div class="faq-question">
+                        <h3>Da li je potrebna rezervacija?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ne nema rezervacije.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Koji su načini plaćanja?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Prihvatamo samo gotovinu.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>Koliko dugo traju usluge?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Šišanje traje oko 25 minuta, brijanje 30 minuta, a fade 30 minuta.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>Radno vreme ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Radno Vreme : Ponedeljak - Petak : 10:00 - 18:00 | Subota : 10:00 - 16:00 | Nedelja : Ne radimo"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kontakt</h2>
+                <p class="section-subtitle"></p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p><a href="tel:+381111234567">+381 65 67 70 989</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Adresa</h4>
+                            <p>Podavalska 60<br>11231 Beograd</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-details">
+                            <h4>Radno vreme</h4>
+                            <p>Pon-Pet: 10:00 - 18:00<br>Subota: 10:00 - 16:00<br>Nedelja: Ne Radimo</p>
+                        </div>
+                    </div>
+                    <div class="whatsapp-btn">
+                        <a href="https://wa.me/381111234567" class="btn btn-whatsapp" target="_blank">
+                            💬 WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-map" data-aos="fade-left">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2835.2641292218996!2d20.458275876798773!3d44.71422068316425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a73c3b4b63057%3A0xeccfb2c68cfd8e17!2sPodavalska%2060%2C%20Beograd%2011231!5e0!3m2!1sen!2srs!4v1758204754626!5m2!1sen!2srs"
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Vlada Frizer</h3>
+                    <p>Profesionalni barbershop sa tradicijom i modernim pristupom.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="TikTok">📱</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Brzi linkovi</h4>
+                    <ul>
+                        <li><a href="#services">Usluge</a></li>
+                        <li><a href="#pricing">Cene</a></li>
+                        <li><a href="#team">Tim</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Usluge</h4>
+                    <ul>
+                        <li>Šišanje</li>
+                        <li>Brijanje</li>
+                        <li>Fade</li>
+                    </ul>
+                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vlada Frizer. Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
